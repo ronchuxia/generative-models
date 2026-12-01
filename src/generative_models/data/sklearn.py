@@ -10,8 +10,8 @@ class MoonsDataset(Dataset):
         self.noise = noise
 
         x, y = make_moons(n_samples=n_samples, shuffle=True, noise=noise)
-        self.x = torch.Tensor(x)
-        self.y = torch.Tensor(y)
+        self.x = torch.tensor(x, dtype=torch.float32)
+        self.y = torch.tensor(y, dtype=torch.long)  # torch.Tensor() is deprecated. torch.tensor() is recommended.
 
     def __len__(self):
         return self.n_samples
@@ -27,8 +27,8 @@ class CirclesDataset(Dataset):
         self.noise = noise
 
         x, y = make_circles(n_samples=n_samples, shuffle=True, noise=noise)
-        self.x = torch.Tensor(x)
-        self.y = torch.Tensor(y)
+        self.x = torch.tensor(x, dtype=torch.float32)
+        self.y = torch.tensor(y, dtype=torch.long)
 
     def __len__(self):
         return self.n_samples
@@ -43,8 +43,8 @@ class BlobsDataset(Dataset):
         self.n_samples = n_samples
 
         x, y = make_blobs(n_samples=n_samples, shuffle=True)
-        self.x = torch.Tensor(x)
-        self.y = torch.Tensor(y)
+        self.x = torch.tensor(x, dtype=torch.float32)
+        self.y = torch.tensor(y, dtype=torch.long)
 
     def __len__(self):
         return self.n_samples
@@ -60,8 +60,8 @@ class MoonsCirclesDataset(Dataset):
 
         x0, y0 = make_moons(n_samples=n_samples, shuffle=True, noise=noise_moons)
         x1, y1 = make_circles(n_samples=n_samples, shuffle=True, noise=noise_circles)
-        self.x0 = torch.Tensor(x0)
-        self.x1 = torch.Tensor(x1)
+        self.x0 = torch.tensor(x0, dtype=torch.float32)
+        self.x1 = torch.tensor(x1, dtype=torch.float32)
 
     def __len__(self):
         return self.n_samples

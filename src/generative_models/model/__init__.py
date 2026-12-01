@@ -1,1 +1,1 @@
-from .mlp import MLP, FlowMatchingMLP
+from .mlp import MLP, FlowMatchingMLP, GuidedFlowMatchingMLP

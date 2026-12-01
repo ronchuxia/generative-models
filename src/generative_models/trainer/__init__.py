@@ -1,1 +1,1 @@
-from .flow_matching import GaussianOTFlowMatchingTrainer, OTFlowMatchingTrainer, FlowMatchingTrainer
+from .flow_matching import GaussianOTFlowMatchingTrainer, OTFlowMatchingTrainer, FlowMatchingTrainer, GuidedGaussianOTFlowMatchingTrainer
